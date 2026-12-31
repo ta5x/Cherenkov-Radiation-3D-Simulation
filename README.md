@@ -18,6 +18,6 @@ This project simulates a neutrino travelling through a three-dimensional array o
 This is an early-stage educational project. Will refine and remove redundancy as I get more familiar with python.
 
 ### Sample Output
-![Sample Output- Direction of the neutrino](direction.png)
-![Sample Output- 3D projection](3D_PROJECTION-1.png)
+![Sample Output- Direction of the neutrino and The point of collision](dir_col.png)
+![Sample Output- 3D projection](3D_PROJECTION-2.png)
 
